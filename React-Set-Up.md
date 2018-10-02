@@ -33,7 +33,7 @@ ReactDOM.render(
      * `import React, { Component } from "react";
 * Create a Signup class:
  ```
-       class Signup extends Component {
+class Signup extends Component {
   render() {
     return (
       <div className="form">
@@ -55,3 +55,10 @@ ReactDOM.render(
   
 }
 ```
+* export the `Signup` class:
+```
+export default Signup;
+```
+
+## How does it all link together?
+* In `index.js` the `ReactDOM.render` will look for something on the `document` that has an `id` of `root`, it will then input the `Signup` class into this element. 
