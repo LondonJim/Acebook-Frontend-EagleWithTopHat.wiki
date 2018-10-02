@@ -32,7 +32,7 @@ ReactDOM.render(
 * Import in the Component class from React:
      * `import React, { Component } from "react";
 * Create a Signup class:
-     * ```
+ ```
        class Signup extends Component {
   render() {
     return (
