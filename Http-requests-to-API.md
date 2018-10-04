@@ -8,3 +8,9 @@ axios.get('http://api.github.com/users')
 .then (response => console.log(response))
 }
 ```
+
+After a request, you can append:
+```
+.then(res =>...)
+```
+to say what to do with the request once it is received
